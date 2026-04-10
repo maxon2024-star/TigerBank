@@ -1,0 +1,22 @@
+{
+  "accounts" : [ {
+    "id" : "3b5d7464-9588-4eea-8007-bbcfcc9a4919",
+    "name" : "max",
+    "initialBalance" : 12345.0,
+    "balance" : 24690.0
+  } ],
+  "categories" : [ {
+    "id" : "8d191af9-e97a-4fa4-8f8f-7d94d64c1aa2",
+    "type" : "INCOME",
+    "name" : "zpshka"
+  } ],
+  "operations" : [ {
+    "id" : "b7d578c6-6f74-471f-a0bf-68a333d7375c",
+    "type" : "INCOME",
+    "bankAccountId" : "3b5d7464-9588-4eea-8007-bbcfcc9a4919",
+    "amount" : 12345.0,
+    "date" : "2026-04-10",
+    "categoryId" : "8d191af9-e97a-4fa4-8f8f-7d94d64c1aa2",
+    "description" : "zpshka prishla"
+  } ]
+}
