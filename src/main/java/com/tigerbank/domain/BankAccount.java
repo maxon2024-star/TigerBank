@@ -1,30 +1,22 @@
 package com.tigerbank.domain;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
-
 import java.util.Objects;
-import java.util.UUID;
 
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class BankAccount {
 
     private String id;
     private String name;
+    private double initialBalance; // <-- ДОБАВЛЕНО
     private double balance;
 
-    // ОБЯЗАТЕЛЬНО для Jackson
-    public BankAccount() {
-    }
+    public BankAccount() {}
 
-    public BankAccount(String name, double balance) {
-        this.id = UUID.randomUUID().toString();
-        this.name = name;
-        this.balance = balance;
-    }
-
-    public BankAccount(String id, String name, double balance) {
+    public BankAccount(String id, String name, double initialBalance, double balance) {
         this.id = id;
         this.name = name;
+        this.initialBalance = initialBalance;
         this.balance = balance;
     }
 
@@ -33,6 +25,9 @@ public class BankAccount {
 
     public String getName() { return name; }
     public void setName(String name) { this.name = name; }
+
+    public double getInitialBalance() { return initialBalance; }
+    public void setInitialBalance(double initialBalance) { this.initialBalance = initialBalance; }
 
     public double getBalance() { return balance; }
     public void setBalance(double balance) { this.balance = balance; }
@@ -54,6 +49,7 @@ public class BankAccount {
         return "BankAccount{" +
                 "id='" + id + '\'' +
                 ", name='" + name + '\'' +
+                ", initialBalance=" + initialBalance +
                 ", balance=" + balance +
                 '}';
     }

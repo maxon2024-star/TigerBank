@@ -42,3 +42,7 @@ tasks.run {
 application {
     mainClass = "com.tigerbank.Main"
 }
+
+tasks.withType<JavaCompile> {
+    options.encoding = "UTF-8"
+}

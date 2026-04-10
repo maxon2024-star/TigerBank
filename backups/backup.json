@@ -1,0 +1,33 @@
+{
+  "accounts" : [ {
+    "id" : "8d818247-5994-4b23-b806-f80001b75bf6",
+    "name" : "max",
+    "balance" : 120000.0
+  }, {
+    "id" : "b85e1d0a-371e-49e9-9c8c-c4f7cb0e9a44",
+    "name" : "nax",
+    "balance" : 190000.0
+  }, {
+    "id" : "949311a6-65aa-4f40-88c9-8b4af5103fcd",
+    "name" : "swagushka",
+    "balance" : 703066.0
+  } ],
+  "categories" : [ {
+    "id" : "d35b5130-2dc3-4b51-817d-b52d4391c45a",
+    "type" : "INCOME",
+    "name" : "Jobbing"
+  }, {
+    "id" : "90238ab0-2f55-4089-b844-96c5afeb7653",
+    "type" : "EXPENSE",
+    "name" : "wife"
+  } ],
+  "operations" : [ {
+    "id" : "221439f0-fbcb-4822-97c2-a4d0b4b8e492",
+    "type" : "INCOME",
+    "bankAccountId" : "949311a6-65aa-4f40-88c9-8b4af5103fcd",
+    "amount" : 12999.0,
+    "date" : "2026-02-01",
+    "categoryId" : "d35b5130-2dc3-4b51-817d-b52d4391c45a",
+    "description" : "job doneee"
+  } ]
+}

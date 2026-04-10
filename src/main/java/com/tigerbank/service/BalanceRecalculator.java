@@ -19,14 +19,14 @@ public class BalanceRecalculator {
         this.operations = operations;
     }
 
-    // полная пересчётка балансов от 0 (все операции применяются заново)
     public void fullRecalculate() {
-        // нулием счета
+        // 1. Откатываем счета к их НАЧАЛЬНОМУ балансу (а не к 0.0)
         for (BankAccount a : accounts.findAll()) {
-            a.setBalance(0.0);
+            a.setBalance(a.getInitialBalance());
             accounts.save(a);
         }
 
+        // 2. Накатываем все операции заново
         Collection<Operation> ops = operations.findAll();
         for (Operation o : ops) {
             accounts.findById(o.getBankAccountId()).ifPresent(account -> {
